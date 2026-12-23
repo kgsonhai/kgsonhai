@@ -6,8 +6,6 @@ I study how engineers can use sensor data to estimate the health of floating off
 
 I also build software that people can use on the web and on their phones. My [bilingual news platform](https://github.com/kgsonhai/intelligent-news-platform) brings those skills together. It collects stories from five Vietnamese publishers, ranks similar coverage and lets readers listen in Vietnamese or English.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/hai-son-nguyen-981459150/) · [Try the face-touch demo](https://kgsonhai.github.io/alarming-touch-face/)
-
 ## Current research
 
 - **Knowledge graphs for engineering.** I use language models and Neo4j to connect turbine components, failure modes, sensor measurements and methods described in research papers.
