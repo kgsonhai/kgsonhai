@@ -1,10 +1,10 @@
 # Hi, I'm Son Hai Nguyen 👋
 
-**PhD researcher at UTTOP, France · AI and full-stack engineering**
+**PhD researcher at UTTOP, France · Multimodal learning · AI and full-stack engineering**
 
-I study how engineers can use sensor data to estimate the health of floating offshore wind turbines. When a turbine starts moving differently, how much of that change comes from the wind and waves, and how much signals wear?
+I work on vision-language models (VLMs) and build software for the web and mobile devices. In [**KRAST**](https://github.com/kgsonhai/KRAST), we study how structured text can help a model distinguish similar actions in video. For example, pouring water and drinking water both involve a cup. The way the hand moves and where the cup goes help tell the actions apart.
 
-I also build software that people can use on the web and on their phones. My [bilingual news platform](https://github.com/kgsonhai/intelligent-news-platform) brings those skills together. It collects stories from five Vietnamese publishers, ranks similar coverage and lets readers listen in Vietnamese or English.
+In my PhD, I study how engineers can use sensor data to estimate the health of floating offshore wind turbines. When a turbine starts moving differently, how much of that change comes from the wind and waves, and how much signals wear?
 
 ## Current research
 
@@ -15,6 +15,7 @@ I also build software that people can use on the web and on their phones. My [bi
 
 | Project | What to explore |
 | --- | --- |
+| [**KRAST · Multimodal action recognition**](https://github.com/kgsonhai/KRAST) | Explore prompt tuning with Vita-CLIP across 55 ETRI-Activity3D classes. Compare [structured prompts](https://etri3ddescription.vercel.app/) describing categories, visible motion and distinguishing cues with the [per-class results](https://github.com/kgsonhai/KRAST#per-class-classification-performance). |
 | [Intelligent News Platform](https://github.com/kgsonhai/intelligent-news-platform) | Follow an article through seven backend processes, from a Scrapy crawl to MinHash ranking, translation and audio playback on React and Expo clients. |
 | [Face Touch Alert](https://github.com/kgsonhai/alarming-touch-face) | Teach a browser two poses using webcam examples, then try the visual and audio alerts in real time. |
 | [Federated Learning Labs](https://github.com/kgsonhai/exercise-federated-learning) | Explore how uneven data distributions, client selection and aggregation affect training in PyTorch coursework. |
@@ -24,7 +25,7 @@ I also build software that people can use on the web and on their phones. My [bi
 
 ## Tools I work with
 
-- **AI and data** — Python, PyTorch, LLMs, Neo4j, knowledge graphs
+- **AI and data** — Python, PyTorch, vision-language models, prompt tuning, LLMs, Neo4j, knowledge graphs
 - **APIs and infrastructure** — FastAPI, Spring Boot, NestJS, MySQL, MongoDB, Redis, Docker, AWS S3
 - **Interfaces** — TypeScript, React, React Native, Android and Java
 
