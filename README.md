@@ -18,10 +18,10 @@ I apply this research to floating offshore wind turbines, where wind, waves and 
 | [**KRAST · Multimodal action recognition**](https://github.com/kgsonhai/KRAST) | Explore how we tuned prompts for Vita-CLIP, a vision-language model (VLM), to recognize 55 actions in ETRI-Activity3D. Compare [structured prompts](https://etri3ddescription.vercel.app/) describing categories, visible motion and distinguishing cues with the [per-class results](https://github.com/kgsonhai/KRAST#per-class-classification-performance). |
 | [Intelligent News Platform](https://github.com/kgsonhai/intelligent-news-platform) | Follow an article through seven backend processes, from a Scrapy crawl to MinHash ranking, translation and audio playback on React and Expo clients. |
 | [Face Touch Alert](https://github.com/kgsonhai/alarming-touch-face) | Teach a browser two poses using webcam examples, then try the visual and audio alerts in real time. |
+| [Footwear Store](https://github.com/kgsonhai/ecommerce-web-app) · [Android client](https://github.com/kgsonhai/ecommerce-mobile-app) | Trace a mobile purchase through the PHP API to the MySQL inventory and web dashboard. |
+| [Snake DQN](https://github.com/kgsonhai/Snake_DQN) | Run a trained PyTorch agent and see how it chooses its next move from nearby obstacles, direction and food location. |
 | [Federated Learning Labs](https://github.com/kgsonhai/exercise-federated-learning) | Explore how uneven data distributions, client selection and aggregation affect training in PyTorch coursework. |
 | [NestJS Boilerplate](https://github.com/kgsonhai/nestjs-boilerplate) | Inspect a TypeScript API with role-based access, Redis caching, background jobs and S3 uploads. |
-| [Snake DQN](https://github.com/kgsonhai/Snake_DQN) | Run a trained PyTorch agent and see how it chooses its next move from nearby obstacles, direction and food location. |
-| [Footwear Store](https://github.com/kgsonhai/ecommerce-web-app) · [Android client](https://github.com/kgsonhai/ecommerce-mobile-app) | Trace a mobile purchase through the PHP API to the MySQL inventory and web dashboard. |
 
 ## Tools I work with
 
