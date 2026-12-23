@@ -21,7 +21,6 @@ I apply this research to floating offshore wind turbines, where wind, waves and 
 | [E-commerce Web App](https://github.com/kgsonhai/ecommerce-web-app) | Browse the PHP and MySQL storefront, then see how staff manage inventory, coupons and orders in the admin dashboard. |
 | [E-commerce Mobile App](https://github.com/kgsonhai/ecommerce-mobile-app) | Follow the Java Android app from product search to checkout and order tracking through the web store’s PHP API. |
 | [Snake DQN](https://github.com/kgsonhai/Snake_DQN) | Run a trained PyTorch agent and see how it chooses its next move from nearby obstacles, direction and food location. |
-| [Federated Learning Labs](https://github.com/kgsonhai/exercise-federated-learning) | Explore how uneven data distributions, client selection and aggregation affect training in PyTorch coursework. |
 | [NestJS Boilerplate](https://github.com/kgsonhai/nestjs-boilerplate) | Inspect a TypeScript API with role-based access, Redis caching, background jobs and S3 uploads. |
 
 ## Tools I work with
